@@ -1,0 +1,50 @@
+# Archivos temporales
+*.tmp
+*.temp
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de log
+*.log
+
+# Archivos de backup
+*.bak
+*.backup
+
+# Archivos de compilación (si se agregan en el futuro)
+*.exe
+*.o
+*.obj
+*.class
+
+# Node modules (si se agregan herramientas web)
+node_modules/
+npm-debug.log*
+
+# Archivos de Python (si se agregan scripts)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Archivos de configuración local
+.env
+.env.local
+
+# Archivos de documentación generados
+docs/_build/
+site/
+
